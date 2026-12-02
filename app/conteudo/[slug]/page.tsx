@@ -5,6 +5,7 @@ import Trilha from '@/components/Trilha';
 import Perguntas from '@/components/Perguntas';
 import ChamadaDiagnostico from '@/components/ChamadaDiagnostico';
 import JsonLd from '@/components/JsonLd';
+import ArtigoMedicao from '@/components/ArtigoMedicao';
 import { artigos, artigo } from '@/lib/conteudo';
 import { TEMAS, SETORES_ROTULO, SITE } from '@/lib/site';
 import { faqJsonLd, trilhaJsonLd, metadados, formatarData } from '@/lib/seo';
@@ -44,6 +45,7 @@ export default async function Artigo({ params }: Props) {
   };
   return (
     <>
+      <ArtigoMedicao slug={a.slug} titulo={a.titulo} tema={a.tema} setores={a.setores} />
       <JsonLd dados={[articleLd, trilhaJsonLd(trilha), ...faqJsonLd(a.perguntas)]} />
       <article className="secao">
         <div className="container artigo">

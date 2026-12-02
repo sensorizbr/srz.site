@@ -591,3 +591,14 @@ summary.topo__link::after { content: ''; width: 7px; height: 7px; border-right: 
   .tabela-comparacao td { border-top: 0; padding: var(--space-1) var(--space-4); }
   .tabela-comparacao td::before { content: attr(data-label); display: block; font: var(--text-rotulo); letter-spacing: .06em; text-transform: uppercase; color: var(--tinta-suave); }
 }
+
+/* Aviso de cookies (dez/2026). Fica à esquerda para não cobrir o botão de WhatsApp. */
+.cookies { position: fixed; left: 16px; right: 88px; bottom: 16px; z-index: 70; max-width: 560px; display: grid; gap: var(--space-3); padding: var(--space-4); background: var(--superficie); color: var(--tinta); border: 1px solid var(--borda); border-radius: var(--radius-md); box-shadow: 0 12px 40px rgba(11, 18, 32, .2); }
+.cookies__texto { margin: 0; font: var(--text-apoio); color: var(--tinta-secundaria); }
+.cookies__texto a { color: var(--acao); }
+.cookies__acoes { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.cookies__acoes .botao { flex: 1 1 120px; }
+.rodape__link { display: inline-flex; align-items: center; min-height: 36px; padding: 0; font: inherit; color: #EAF1FB; background: none; border: 0; cursor: pointer; }
+.rodape__link:hover { color: #4DB4FF; }
+.rodape__link:focus-visible { outline: 2px solid var(--foco); outline-offset: 2px; }
+@media print { .cookies { display: none; } }

@@ -11,6 +11,8 @@ import Footer from '@/components/Footer';
 import BotaoWhatsapp from '@/components/BotaoWhatsapp';
 import JsonLd from '@/components/JsonLd';
 import Analytics from '@/components/Analytics';
+import Medicao from '@/components/Medicao';
+import AvisoCookies from '@/components/AvisoCookies';
 import { SITE } from '@/lib/site';
 import { organizacaoJsonLd } from '@/lib/seo';
 
@@ -42,7 +44,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main id="conteudo">{children}</main>
         <Footer />
         <BotaoWhatsapp />
+        <AvisoCookies />
         <Analytics />
+        <Medicao />
       </body>
     </html>
   );

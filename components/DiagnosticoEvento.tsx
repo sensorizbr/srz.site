@@ -95,6 +95,7 @@ export default function DiagnosticoEvento({ evento }: { evento: Evento }) {
   function aoEnviar(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     if (!etapaCompleta(r, etapa)) return;
+    registrarEvento('etapa_diagnostico', { etapa: etapa + 1, total: TOTAL_ETAPAS });
     if (!ultima) setEtapa(etapa + 1);
     else enviar(e.currentTarget);
   }

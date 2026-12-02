@@ -10,6 +10,9 @@ export const SITE = {
   ouvidoria: 'mailto:ouvidoria@sensoriz.com.br',
   // ID de medição do Google Analytics 4 (propriedade "LandingPage", fluxo web do site).
   gaId: 'G-MFZQWY490B',
+  // ID do projeto no Microsoft Clarity (mapa de calor e gravação de sessão). Vazio = Clarity desligado.
+  // Só carrega depois que a pessoa aceita os cookies.
+  clarityId: '',
   redes: {
     linkedin: 'https://www.linkedin.com/company/sensoriz/',
     instagram: 'https://www.instagram.com/sensorizbr/',

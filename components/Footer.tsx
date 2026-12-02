@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Logo from './Logo';
+import PreferenciasCookies from './PreferenciasCookies';
 import { SITE, SETORES_ROTULO } from '@/lib/site';
 import { PRODUTOS } from '@/lib/produtos';
 import { CASOS_DE_USO } from '@/lib/casos-de-uso';
@@ -34,6 +35,7 @@ export default function Footer() {
             <li><a href={SITE.ouvidoria}>Ouvidoria</a></li>
             <li><Link href="/politicas">Políticas</Link></li>
             <li><Link href="/politicas/privacidade">Privacidade (LGPD)</Link></li>
+            <li><PreferenciasCookies /></li>
           </ul>
         </nav>
       </div>
