@@ -8,6 +8,8 @@ export const SITE = {
   loginCore: 'https://core.sensoriz.com.br/login',
   whatsapp: 'https://wa.me/5511937140742?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Sensoriz',
   ouvidoria: 'mailto:ouvidoria@sensoriz.com.br',
+  // ID de medição do Google Analytics 4 (propriedade "LandingPage", fluxo web do site).
+  gaId: 'G-MFZQWY490B',
   redes: {
     linkedin: 'https://www.linkedin.com/company/sensoriz/',
     instagram: 'https://www.instagram.com/sensorizbr/',

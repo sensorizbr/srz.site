@@ -5,6 +5,7 @@
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { SETORES_ROTULO } from '@/lib/site';
+import { registrarEvento } from '@/lib/analytics';
 
 export default function FormDiagnostico() {
   const form = useRef<HTMLFormElement>(null);
@@ -31,6 +32,7 @@ export default function FormDiagnostico() {
     try {
       const r = await fetch('/api/diagnostico', { method: 'POST', body: new FormData(e.currentTarget), headers: { Accept: 'application/json' } });
       if (!r.ok) throw new Error();
+      registrarEvento('generate_lead', { metodo: 'diagnostico' });
       form.current?.reset();
       setRetorno('Recebemos o seu pedido. O nosso time entra em contato em até um dia útil.');
     } catch {

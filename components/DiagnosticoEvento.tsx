@@ -5,6 +5,7 @@
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { SITE } from '@/lib/site';
+import { registrarEvento } from '@/lib/analytics';
 import type { Evento } from '@/lib/eventos';
 import {
   PERFIS, ESCOPOS, FAIXAS, REGISTROS, EXCURSOES, QUALIFICACOES, PERDAS, VALORES_LOTE, AFERICOES, MINUTOS_RODADA, CUSTOS_HORA, PRIORIDADES,
@@ -81,6 +82,7 @@ export default function DiagnosticoEvento({ evento }: { evento: Evento }) {
     try {
       const resp = await fetch('/api/diagnostico', { method: 'POST', body: dados, headers: { Accept: 'application/json' } });
       if (!resp.ok) throw new Error();
+      registrarEvento('generate_lead', { metodo: 'diagnostico_roi' });
       setRetorno('');
       setFase('resultado');
     } catch {

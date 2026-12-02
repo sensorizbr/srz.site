@@ -7,6 +7,7 @@ import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { SITE } from '@/lib/site';
+import { registrarEvento } from '@/lib/analytics';
 
 const NUMERO = SITE.whatsapp.match(/wa\.me\/(\d+)/)?.[1] ?? '';
 
@@ -42,6 +43,7 @@ export default function BotaoWhatsapp() {
     const dados = new FormData(e.currentTarget);
     const nome = String(dados.get('nome') ?? '').trim();
     const empresa = String(dados.get('empresa') ?? '').trim();
+    registrarEvento('generate_lead', { metodo: 'whatsapp', pagina: caminho ?? '' });
     try { navigator.sendBeacon('/api/diagnostico', dados); } catch { /* o WhatsApp abre mesmo assim */ }
     const texto = `Olá, sou ${nome}, da ${empresa}. Quero falar sobre monitoramento.`;
     const url = `https://wa.me/${NUMERO}?text=${encodeURIComponent(texto)}`;
@@ -83,7 +85,7 @@ export default function BotaoWhatsapp() {
         href={SITE.whatsapp}
         aria-label="Falar com a Sensoriz pelo WhatsApp"
         aria-expanded={aberto}
-        onClick={(e) => { e.preventDefault(); enviando.current = false; setAberto((v) => !v); }}
+        onClick={(e) => { e.preventDefault(); enviando.current = false; if (!aberto) registrarEvento('click_whatsapp', { pagina: caminho ?? '' }); setAberto((v) => !v); }}
       >
         <IconeWhatsapp />
       </a>
