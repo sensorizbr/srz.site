@@ -11,7 +11,7 @@ export default function Footer() {
       <div className="container rodape__grade">
         <div className="rodape__marca">
           <Logo largura={150} sempreNegativo />
-          <p>Monitoramento de ativos sensíveis em tempo real.</p>
+          <p>Transformamos a incerteza em visibilidade.</p>
           <Link className="botao botao--primario" href="/diagnostico">Solicitar diagnóstico</Link>
         </div>
         <nav aria-label="Produtos">

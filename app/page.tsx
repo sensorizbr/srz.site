@@ -14,7 +14,7 @@ import { artigos } from '@/lib/conteudo';
 import { SITE } from '@/lib/site';
 import { metadados } from '@/lib/seo';
 
-export const metadata = { ...metadados({ titulo: 'Sensoriz | Monitoramento de ativos sensíveis em tempo real', caminho: '/' }), title: { absolute: 'Sensoriz | Monitoramento de ativos sensíveis em tempo real' } };
+export const metadata = { ...metadados({ titulo: 'Sensoriz | Visibilidade e monitoramento de ativos sensíveis em tempo real', caminho: '/' }), title: { absolute: 'Sensoriz | Visibilidade e monitoramento de ativos sensíveis em tempo real' } };
 
 const PROBLEMAS = [
   { texto: 'Perdi carga por temperatura', href: '/solucoes/logistica-e-cadeia-fria' },

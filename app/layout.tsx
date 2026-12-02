@@ -18,7 +18,7 @@ import { organizacaoJsonLd } from '@/lib/seo';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
-  title: { default: 'Sensoriz | Monitoramento de ativos sensíveis em tempo real', template: '%s | Sensoriz' },
+  title: { default: 'Sensoriz | Visibilidade e monitoramento de ativos sensíveis em tempo real', template: '%s | Sensoriz' },
   description: SITE.descricao,
   icons: { icon: '/favicon-32.png', apple: '/apple-touch-icon.png' },
   alternates: { types: { 'application/rss+xml': '/conteudo/rss.xml' } },
