@@ -22,7 +22,7 @@ export default function AvisoCookies() {
   return (
     <section className="cookies" role="region" aria-label="Aviso de cookies" data-local="cookies">
       <p className="cookies__texto">
-        Usamos cookies para medir como o site é usado e melhorar o conteúdo. Você pode recusar. Saiba mais na{' '}
+        Usamos cookies para medir o uso do site e melhorar o conteúdo. Saiba mais na{' '}
         <Link href="/politicas/privacidade">política de privacidade</Link>.
       </p>
       <div className="cookies__acoes">
