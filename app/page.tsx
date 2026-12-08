@@ -14,7 +14,7 @@ import { artigos } from '@/lib/conteudo';
 import { SITE } from '@/lib/site';
 import { metadados } from '@/lib/seo';
 
-export const metadata = { ...metadados({ titulo: 'Sensoriz | Visibilidade e monitoramento de ativos sensíveis em tempo real', caminho: '/' }), title: { absolute: 'Sensoriz | Visibilidade e monitoramento de ativos sensíveis em tempo real' } };
+export const metadata = { ...metadados({ titulo: 'Sensoriz | Visibilidade e monitoramento de ativos sensíveis em tempo real', caminho: '/' }), title: { absolute: 'Sensoriz | Visibilidade e monitoramento de ativos sensíveis em tempo real' }, verification: { other: { 'business-profile-verification': 'aGsozmeCXQ6wOd2N9V55dlCI1cvJ25RlFW62oO75Pxg' } } };
 
 const PROBLEMAS = [
   { texto: 'Perdi carga por temperatura', href: '/solucoes/logistica-e-cadeia-fria' },
