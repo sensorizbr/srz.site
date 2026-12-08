@@ -23,6 +23,7 @@ export default function Footer() {
           <ul>
             {Object.entries(SETORES_ROTULO).map(([id, nome]) => <li key={id}><Link href={`/solucoes/${id}`}>{nome}</Link></li>)}
             {CASOS_DE_USO.map((c) => <li key={c.slug}><Link href={`/solucoes/${c.slug}`}>{c.nome}</Link></li>)}
+            <li><Link href="/data-logger">Data logger ou tempo real</Link></li>
           </ul>
         </nav>
         <nav aria-label="Institucional">

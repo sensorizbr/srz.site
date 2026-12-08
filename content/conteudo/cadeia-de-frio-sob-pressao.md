@@ -18,6 +18,8 @@ A pergunta que fica para os líderes de operação é: até quando sua empresa v
 
 Depender de dataloggers passivos cria uma falsa sensação de segurança. Na prática, essa tecnologia limita a operação a um diagnóstico retroativo: a sua equipe de logística só descobre que houve uma quebra de temperatura quando o produto já chegou ao destino.
 
+Entenda [quando o data logger não basta](/data-logger).
+
 Nesse momento, o descarte do lote muitas vezes já é inevitável. Operar dessa forma significa trabalhar no escuro, reagindo a prejuízos que já aconteceram em vez de preveni-los. A falta de visibilidade em tempo real transforma pequenos desvios em perdas financeiras massivas devido a retrabalhos, reentregas e multas regulatórias.
 
 ## O ralo financeiro: onde o dinheiro está vazando?

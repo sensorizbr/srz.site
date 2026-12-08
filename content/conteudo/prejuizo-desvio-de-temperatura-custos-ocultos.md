@@ -44,6 +44,8 @@ O que falta é informação no momento em que ela ainda pode mudar o resultado.
 
 O datalogger passivo cumpre a exigência de registro, mas entrega o dado depois. A carga chega, o dispositivo é recolhido, os dados são descarregados e só então a equipe descobre que houve excursão às 3h da manhã do segundo dia de trajeto. O laudo é correto e chega tarde. Toda a cadeia de custos descrita acima já foi acionada no momento em que o gestor toma conhecimento do evento.
 
+Veja [o que muda do data logger para o tempo real](/data-logger).
+
 Esse intervalo entre o desvio acontecer e alguém ficar sabendo é o ponto cego logístico da operação. Não é falta de controle, é atraso de informação, e ele tem valor financeiro mensurável: é a diferença entre reposicionar uma carga em trânsito e emitir um laudo de descarte.
 
 A RDC 430/2020 exige o monitoramento das condições de transporte com instrumentos calibrados e a aplicação de sistemas de controle de temperatura, além de o transportador fornecer ao contratante os dados de conservação. Ela define o registro mínimo, não a velocidade da informação. Essa parte é decisão de gestão, não de compliance.

@@ -39,6 +39,8 @@ Uma [reportagem do Diário do Comércio](https://diariodocomercio.com.br/economi
 
 Não. Um datalogger passivo guarda as medições e entrega o histórico quando alguém o recolhe e lê os dados. Uma solução de monitoramento leva a medição até uma pessoa enquanto o desvio acontece.
 
+Veja a [diferença entre data logger e monitoramento em tempo real](/data-logger).
+
 Sem o aviso na hora, a operação só descobre o desvio quando abre a porta ou lê o relatório. Aí a decisão deixa de ser proteger a carga e passa a ser decidir o que fazer com ela: descartar, separar ou investigar.
 
 As diferenças que importam para você:

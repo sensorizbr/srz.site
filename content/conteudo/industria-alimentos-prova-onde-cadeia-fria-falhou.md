@@ -39,6 +39,8 @@ Para a indústria, isso significa que a maior parte das perdas é tratada como c
 
 Um estudo-piloto apresentado em 2026 pela Too Good To Go acompanhou cinco paletes de frutas, entre berries e abacates, do México até o Kuwait, com registradores de temperatura em cada carga. Segundo a organização, cerca de 20% da perda de alimentos vem de uma quebra na cadeia fria. A conclusão dos participantes foi direta: falta transparência entre os elos, e isso cria um problema de responsabilização ([Cargo Facts](https://cargofacts.com/allposts/carriers/pilot-food-transport-study-reveals-greater-need-for-cool-chain-transparency/)).
 
+Registrar a temperatura não é o mesmo que avisar a tempo. Veja a [diferença entre data logger e tempo real](/data-logger).
+
 Para quem produz, o cenário se repete:
 
 - O transportador afirma que entregou dentro da faixa.

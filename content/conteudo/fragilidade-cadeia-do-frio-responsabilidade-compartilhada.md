@@ -22,6 +22,8 @@ O maior risco financeiro de uma indústria ocorre quando a carga ou o ativo sai 
 
 Se houver uma falha de refrigeração ou um impacto severo, a empresa sofre um apagão de dados e só descobrirá o problema no destino final. O uso de dataloggers passivos condena a sua equipe a realizar autópsias de carga. Sem visibilidade em tempo real, as investigações são baseadas no passado, quando a perda de milhões em inventário já é irreversível.
 
+Compare o [data logger com o monitoramento em tempo real](/data-logger).
+
 ## Matriz de Responsabilidade Compartilhada: Quem Faz o Quê?
 
 Garantir a integridade do medicamento termolábil é um esforço conjunto. Conforme o Guia ABOL, a interdependência dos atores é clara e exige dados precisos de cada parte:
