@@ -25,6 +25,8 @@ Essa é a realidade de empresas que usam análise preditiva e IoT para proteger 
 - Localização híbrida (GPS, rede celular e Wi-Fi) em ambientes fechados e abertos.
 - Integração com sistemas de segurança existentes.
 
+Conheça o [monitoramento de data centers e ativos de alto valor](/solucoes/ativos-de-alto-valor).
+
 ## Não deixe o acaso definir o destino da sua carga
 
 Quer evitar perdas milionárias? Fale com nossos especialistas e transforme dados em proteção.

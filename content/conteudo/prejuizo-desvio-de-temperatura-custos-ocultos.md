@@ -86,6 +86,8 @@ Para a diretoria, a entrega prática é em três frentes:
 
 O escopo cobre cadeia do frio, rastreamento de ativos e inventário automatizado, nas operações que não podem falhar.
 
+Conheça o [monitoramento da cadeia fria, do estoque à entrega](/solucoes/logistica-e-cadeia-fria).
+
 Para avaliar o cenário da sua operação, fale com nosso time comercial: [contato@sensoriz.com.br](mailto:contato@sensoriz.com.br)
 
 ## Fontes e referências

@@ -69,6 +69,8 @@ Monitorar a temperatura do produto depois que ele sai da fábrica transforma per
 
 O objetivo não é ter mais um painel. É ter informação suficiente, na hora certa, para proteger margem e reputação.
 
+Conheça o [monitoramento da cadeia fria, do estoque à entrega](/solucoes/logistica-e-cadeia-fria).
+
 ## Uma pergunta para levar para a próxima reunião
 
 Se um cliente rejeitar um lote amanhã alegando temperatura, você consegue provar em qual trecho aconteceu, por quanto tempo e quem era o responsável?

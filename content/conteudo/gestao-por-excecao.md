@@ -38,3 +38,5 @@ O resultado é que o problema é descoberto depois: quando a carga chega, quando
 Quando tudo gera aviso, a equipe deixa de prestar atenção nos avisos. Na gestão por exceção, o alerta só chega quando pede ação, e por isso é levado a sério.
 
 Os registros continuam completos para quem precisar consultar: o histórico de cada ativo fica disponível para auditoria, com data, hora, unidade e estado de cada leitura.
+
+Conheça a [Sensoriz CORE, a plataforma de monitoramento em tempo real](/produtos/sensoriz-core).

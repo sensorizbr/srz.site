@@ -73,6 +73,8 @@ A **Sensoriz CORE** cria o **Gêmeo Digital** da operação, com alerta em tempo
 
 O ganho é tempo entre o desvio e a decisão, e é esse intervalo que separa um susto de uma carga perdida.
 
+Veja o [monitoramento de temperatura em câmaras frias e armazéns](/solucoes/estoque-parado).
+
 Transforme a sua logística em referência. Fale com nossos especialistas.
 
 *Fontes: [NC News, 13/11/2026](https://ncnews.com.br/2026/11/13/temporal-em-sao-paulo-imoveis-sem-luz/) · [Brasil em Folhas, 13/11/2026](https://brasilemfolhas.com.br/2026/11/temporal-provoca-alagamentos-e-deixa-18-mil-imoveis-sem-luz-em-sao-paulo/) · [CFF, 22/07/2026](https://site.cff.org.br/noticia/Noticias-gerais/22/07/2026/el-nino-exige-preparacao-do-sistema-de-saude-para-proteger-a-populacao) · [Diário do Comércio, 10/09/2026](https://diariodocomercio.com.br/economia/el-nino-transporte-medicamentos-planejamento/) · [RDC 430/2020, Anvisa](https://www.gov.br/anvisa/en/rules-and-regulations/arquivos/rdc-430_2020.pdf)*

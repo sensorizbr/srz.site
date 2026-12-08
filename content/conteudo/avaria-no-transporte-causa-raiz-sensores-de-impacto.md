@@ -80,6 +80,8 @@ Para quem conduz um projeto de melhoria em supply chain, o caminho desse case po
 
 A **Sensoriz CORE** organiza as leituras de cada viagem e forma o Gêmeo Digital da operação, o que facilita a análise de causa raiz e a preparação para auditoria.
 
+Veja o [monitoramento de cargas em trânsito](/solucoes/estoque-em-movimento).
+
 ## Vamos conversar sobre a sua operação?
 
 Cada operação tem suas rotas, seus parceiros e seus pontos críticos. Se você lidera melhoria de processos, qualidade ou logística, vamos conversar sobre como montar essa evidência na sua operação e construir a solução junto com o seu time.

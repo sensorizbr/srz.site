@@ -67,6 +67,8 @@ Quer saber como replicar esse sucesso na sua operação?
 
 A conformidade com RDC 430 e RDC 653 não precisa ser um pesadelo burocrático. Com a tecnologia certa, você transforma dados em vantagem estratégica: menos custos, mais segurança e uma reputação blindada.
 
+Conheça o [monitoramento da cadeia fria, do estoque à entrega](/solucoes/logistica-e-cadeia-fria).
+
 Sua operação está preparada para a próxima fiscalização?
 
 Não espere um recall para agir! Agende uma demonstração gratuita e descubra como a Sensoriz pode apoiar sua operação na conformidade com as RDCs 430 e 653.

@@ -45,6 +45,8 @@ Nas cinco perguntas, o gargalo raramente é a falta de dado. É o dado espalhado
 
 A Sensoriz CORE reúne em um só lugar a localização e a condição da carga, parada ou em movimento. Com a gestão por exceção, a equipe não precisa vigiar tela o dia todo: é avisada quando existe uma excursão de temperatura de verdade. E o relatório Anvisa, com QR code, organiza o histórico da operação em um formato pronto para a conversa com a fiscalização.
 
+Conheça o [monitoramento da cadeia fria, do estoque à entrega](/solucoes/logistica-e-cadeia-fria).
+
 ## Em quanto tempo a sua equipe responderia?
 
 Se a Anvisa chegasse hoje, em quanto tempo a sua equipe responderia onde está cada lote e em que condição ele estava?

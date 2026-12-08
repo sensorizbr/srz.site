@@ -48,4 +48,6 @@ Tratar roubo de carga e ruptura de temperatura como riscos independentes signifi
 
 Para quem lida com produtos de alta complexidade, essa não é uma escolha entre segurança patrimonial e conformidade regulatória. É a mesma decisão, vista de dois ângulos diferentes. Quem enxerga os dois riscos com o mesmo nível de detalhe reduz perdas nas duas frentes ao mesmo tempo, em vez de proteger metade da operação e torcer pela outra metade.
 
+Veja o [monitoramento de cargas em trânsito](/solucoes/estoque-em-movimento).
+
 *Fonte: Report nstech de Roubo de Cargas, primeiro semestre de 2026.*

@@ -51,3 +51,5 @@ Mais ainda, a partir dos dados de monitoramento, a ANVISA poderá determinar a i
 ## Reflexos e Conclusão
 
 A RDC 982/2025 representa um avanço regulatório, alinhando a ANVISA a práticas internacionais e a ferramentas tecnológicas como a inteligência artificial. Para as empresas do setor, essa mudança exige uma adaptação estratégica. O foco agora deve ser em uma gestão de qualidade robusta e ininterrupta, capaz de comprovar a conformidade a qualquer momento. A transparência na comunicação com a agência e a manutenção de um histórico impecável de Boas Práticas se tornam mais cruciais do que nunca para garantir a continuidade das operações e evitar a possibilidade de cancelamento do certificado.
+
+Conheça a [Sensoriz CORE, a plataforma de monitoramento em tempo real](/produtos/sensoriz-core).

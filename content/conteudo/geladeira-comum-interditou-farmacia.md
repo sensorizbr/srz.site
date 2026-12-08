@@ -80,6 +80,8 @@ Se algo sai da faixa certa, você recebe um alerta na hora e pode agir antes de 
 
 E quando a fiscalização chegar, o histórico completo já está pronto para mostrar. Sem correria, sem planilha rasurada.
 
+Veja como funciona o [monitoramento de temperatura para farmácias e clínicas](/solucoes/farmacias-e-clinicas).
+
 ## Uma pergunta para você
 
 Se a Anvisa entrasse na sua farmácia amanhã, você conseguiria mostrar a temperatura da sua geladeira e as condições das suas salas nos últimos 90 dias?

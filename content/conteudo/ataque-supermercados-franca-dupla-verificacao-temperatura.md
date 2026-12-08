@@ -62,6 +62,8 @@ O histórico gerado por essa medição independente também serve como evidênci
 
 É importante ser direto sobre o limite dessa proposta. A Sensoriz não impede um ataque ao equipamento de refrigeração. O que ela faz é reduzir o dano, porque encurta o tempo entre o desvio e a decisão. Em um episódio como o francês, o tamanho da perda depende em grande parte desse intervalo.
 
+Veja o [monitoramento de temperatura em câmaras frias e armazéns](/solucoes/estoque-parado).
+
 ## Três perguntas para a sua operação
 
 - Quem confirma a temperatura da sua operação além do sistema que a controla?

@@ -74,6 +74,8 @@ Em uma inspeção, o relatório Anvisa por QR code dá ao inspetor acesso sem lo
 
 A CORE não substitui a adequação física do armazém, que é responsabilidade do operador. Ela dá ao dono da carga um registro independente do que aconteceu com o produto.
 
+Veja o [monitoramento de temperatura em câmaras frias e armazéns](/solucoes/estoque-parado).
+
 ## Perguntas para levar à próxima reunião
 
 - Quais estoques estão em armazéns de terceiros e quanto capital eles representam?

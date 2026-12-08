@@ -68,6 +68,8 @@ Com a gestão por exceção, **ninguém precisa vigiar tela**. A equipe só é a
 
 **O ganho para o dono é tempo de reação e dado para decidir:** o aviso chega na hora da excursão, e não na segunda de manhã.
 
+Veja como funciona o [monitoramento de temperatura para farmácias e clínicas](/solucoes/farmacias-e-clinicas).
+
 ## Perguntas para levar à próxima reunião
 
 - Quem é avisado hoje se o equipamento falhar no sábado?

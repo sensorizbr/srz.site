@@ -81,4 +81,6 @@ No transporte multimodal, a diferença entre lucro e prejuízo está na capacida
 
 Na Sensoriz, não vendemos sensores. Entregamos conhecimento.
 
+Veja o [monitoramento de cargas em trânsito](/solucoes/estoque-em-movimento).
+
 Quer saber como adaptar nossas soluções à sua operação? Fale conosco.

@@ -81,6 +81,8 @@ A prova de que a sua empresa não desperdiçou vale tanto quanto a prova de que 
 
 A cadeia de frio não precisa continuar sendo uma caixa preta de riscos financeiros e regulatórios. Ao substituir a verificação manual por sensores inteligentes e alertas preditivos, sua operação transforma o compliance em vantagem competitiva e a sustentabilidade em resultado financeiro direto.
 
+Conheça o [monitoramento da cadeia fria, do estoque à entrega](/solucoes/logistica-e-cadeia-fria).
+
 Sua operação ainda depende de "autópsias de carga"?
 
 Elimine os pontos cegos da sua cadeia de frio com a plataforma de visibilidade em tempo real da Sensoriz.

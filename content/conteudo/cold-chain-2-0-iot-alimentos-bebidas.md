@@ -57,4 +57,6 @@ Como levar isso para a sua operação?
 
 A fiscalização sobre a cadeia de frio está cada vez mais rigorosa. Empresas que não investirem em tecnologia IoT estarão sujeitas a riscos financeiros e perda de competitividade.
 
+Conheça o [monitoramento da cadeia fria, do estoque à entrega](/solucoes/logistica-e-cadeia-fria).
+
 ## Sua operação está preparada para o futuro?

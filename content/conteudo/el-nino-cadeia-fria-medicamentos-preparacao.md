@@ -63,6 +63,8 @@ A Sensoriz CORE acompanha a temperatura de armazéns, câmaras e transporte de f
 
 O El Niño não dá para controlar. A preparação, sim. E ela começa antes do pico. [Fale com o time da Sensoriz](/diagnostico).
 
+Conheça o [monitoramento da cadeia fria, do estoque à entrega](/solucoes/logistica-e-cadeia-fria).
+
 ## Fontes
 
 - [NOAA CPC, ENSO: situação atual e previsões (28/09/2026)](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.pdf)

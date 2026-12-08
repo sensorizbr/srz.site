@@ -40,4 +40,6 @@ A tecnologia não deve ser uma barreira operacional. Por isso, a implementação
 
 Para o Decisor (C-Level), isso se traduz em proteção de margem, redução do Custo Total de Propriedade (TCO) e conformidade garantida. Para o Gestor de Logística, significa o fim do trabalho burocrático de "apagar incêndios" diários, substituindo planilhas manuais por inteligência acionável.
 
+Conheça o [monitoramento da cadeia fria, do estoque à entrega](/solucoes/logistica-e-cadeia-fria).
+
 Sua operação logística ainda depende de diagnósticos tardios? Transforme a sua logística em referência. Fale com um de nossos especialistas e descubra como garantir a integridade total da sua cadeia de frio.

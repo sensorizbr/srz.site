@@ -65,4 +65,6 @@ Na lógica da **gestão por exceção**, ninguém precisa vigiar painel o dia in
 
 Monitorar a temperatura não é aumento de custo. É melhoria da qualidade e da segurança dos pacientes. Pense no que um único desvio sem resposta pode custar: descarte, recolhimento, multa e ruptura no abastecimento.
 
+Veja como funciona o [monitoramento de temperatura para farmácias e clínicas](/solucoes/farmacias-e-clinicas).
+
 Transforme a sua logística em referência. Fale com nossos especialistas.

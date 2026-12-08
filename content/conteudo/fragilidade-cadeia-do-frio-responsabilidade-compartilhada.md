@@ -46,4 +46,6 @@ Por meio de Tecnologias Inteligentes e Conectadas, nossos Hubs e Tags criam o G�
 
 O resultado? Adequação à RDC 430/653 com evidência auditável e muito menos perdas preventivas.
 
+Conheça o [monitoramento da cadeia fria, do estoque à entrega](/solucoes/logistica-e-cadeia-fria).
+
 Transforme a sua logística em referência. Fale com nossos especialistas.

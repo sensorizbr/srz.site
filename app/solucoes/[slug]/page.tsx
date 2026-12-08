@@ -5,6 +5,7 @@ import PaginaCasoDeUso from '@/components/paginas/PaginaCasoDeUso';
 import { SETORES, setorPorId } from '@/lib/setores';
 import { CASOS_DE_USO, casoPorSlug } from '@/lib/casos-de-uso';
 import { metadados } from '@/lib/seo';
+import { SEO_PAGINAS } from '@/lib/seo-paginas';
 
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
@@ -12,10 +13,9 @@ export const generateStaticParams = () => [...SETORES.map((s) => ({ slug: s.id }
 
 export async function generateMetadata({ params }: Props) {
   const slug = (await params).slug;
-  const s = setorPorId(slug);
-  if (s) return metadados({ titulo: `${s.nome}: monitoramento em tempo real`, descricao: s.resumo, caminho: `/solucoes/${s.id}` });
-  const c = casoPorSlug(slug)!;
-  return metadados({ titulo: `${c.nome}: monitoramento em tempo real`, descricao: c.resumo, caminho: `/solucoes/${c.slug}` });
+  const item = setorPorId(slug) ?? casoPorSlug(slug)!;
+  const seo = SEO_PAGINAS[slug] ?? { titulo: `${item.nome}: monitoramento em tempo real`, descricao: item.resumo };
+  return metadados({ ...seo, caminho: `/solucoes/${slug}` });
 }
 
 export default async function PaginaSolucao({ params }: Props) {

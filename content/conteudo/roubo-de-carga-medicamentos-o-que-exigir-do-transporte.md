@@ -65,6 +65,8 @@ Uma boa resposta às cinco perguntas tem um efeito prático: a equipe só é cha
 
 A **Sensoriz CORE** cria o **Gêmeo Digital** da operação: reúne em um só lugar a localização e a condição da carga, parada ou em movimento, e aplica a gestão por exceção, para que o time aja só no que precisa de decisão.
 
+Veja o [monitoramento de cargas em trânsito](/solucoes/estoque-em-movimento).
+
 Transforme a sua logística em referência. Fale com nossos especialistas.
 
 *Fontes: [Mundo Logística, 16/09/2026](https://mundologistica.com.br/noticias/rio-de-janeiro-passa-a-liderar-roubos-de-cargas-no-brasil) · [Diário do Rio, 08/09/2026](https://www.diariodorio.com/seguranca/2026/09/08/rj-lidera-ranking-nacional-de-roubo-de-cargas-e-roubos-de-medicamentos-disparam-em-2026.html) · [Medicina S/A, 05/11/2026](https://medicinasa.com.br/?p=173624)*

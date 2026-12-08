@@ -60,6 +60,8 @@ Não se trata de abandonar a complexidade técnica, mas de priorizar a simplicid
 
 A pergunta que fica é: estamos dispostos a desconstruir nosso fascínio pelo "high-tech" para construir soluções que realmente funcionem?
 
+Conheça a [Sensoriz CORE, a plataforma de monitoramento em tempo real](/produtos/sensoriz-core).
+
 **Para reflexão:**
 
 - Como sua empresa mede o sucesso de uma tecnologia: pelo número de funcionalidades ou pela adoção real das equipes?

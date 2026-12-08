@@ -60,4 +60,6 @@ A verdadeira inovação não está na coleta de dados, mas em como eles são ent
 
 É assim que a tecnologia deixa de ser uma ferramenta de especialistas e se torna um aliado universal — simples, democrático e transformador.
 
+Veja o [monitoramento de cargas em trânsito](/solucoes/estoque-em-movimento).
+
 Pronto para levar conhecimento estratégico a toda sua equipe? Fale com a Sensoriz e descubra qual setor da sua operação mais ganha com dados simplificados.

@@ -30,6 +30,8 @@ Nossa tecnologia IoT oferece:
 
 **Caso real:** Uma empresa de equipamentos médicos reduziu roubos em 90% após implementar sensores de luminosidade e geofencing.
 
+Conheça o [monitoramento de data centers e ativos de alto valor](/solucoes/ativos-de-alto-valor).
+
 ## O futuro da logística segura já chegou. Sua operação está preparada?
 
 Proteja seus ativos valiosos com tecnologia de ponta. Agende uma demonstração e descubra como reduzir riscos em 48 horas.

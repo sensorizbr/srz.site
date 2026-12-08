@@ -62,6 +62,8 @@ A Sensoriz CORE cria o Gêmeo Digital da operação: acompanha a temperatura e a
 
 Com a gestão por exceção, ninguém precisa vigiar tela: a equipe é avisada quando há excursão de temperatura, a tempo de agir. E o histórico fica guardado, entrega por entrega, pronto para responder a um cliente, a um parceiro ou à fiscalização. É Compliance as a Service: a evidência é gerada pela operação, sem planilha e sem retrabalho.
 
+Veja como funciona o [monitoramento de temperatura para farmácias e clínicas](/solucoes/farmacias-e-clinicas).
+
 ## Uma pergunta para levar à próxima reunião
 
 Se um cliente questionar hoje a temperatura de uma entrega de ontem, quanto tempo a sua equipe leva para responder com dados?

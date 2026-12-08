@@ -33,6 +33,8 @@ Por fim, o geofencing mostra seu valor na preservação ambiental. Em reservas n
 
 O futuro dessa tecnologia está na integração com inteligência artificial e big data, onde cercas virtuais se ajustam dinamicamente. Imagine estacionamentos que redimensionam vagas conforme a demanda horária, ou fazendas que reconfiguram pastagens automaticamente conforme a sazonalidade. Na Sensoriz, desenvolvemos soluções adaptáveis que transformam dados de localização em decisões estratégicas, reduzindo custos e elevando a produtividade.
 
+Veja o [monitoramento de cargas em trânsito](/solucoes/estoque-em-movimento).
+
 Geofencing não é sobre limites — é sobre liberdade para inovar.
 
 Descubra como reinventar sua operação: [contato@sensoriz.com.br](mailto:contato@sensoriz.com.br)

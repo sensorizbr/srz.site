@@ -83,6 +83,8 @@ Uma fabricante de sucos orgânicos enfrentava problemas recorrentes de fermenta�
 
 A tendência regulatória é exigir cada vez mais evidência contínua das condições de conservação. Empresas que não investirem em análise de dados ficarão fora do jogo.
 
+Conheça o [monitoramento da cadeia fria, do estoque à entrega](/solucoes/logistica-e-cadeia-fria).
+
 ## Sua operação está preparada para o futuro regulatório?
 
 Não espere um desastre para agir! Agende uma consultoria gratuita e descubra como a análise preditiva pode salvar sua operação.
